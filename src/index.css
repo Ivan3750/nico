@@ -1,0 +1,71 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;800;900&family=DM+Sans:wght@400;500;600;700&display=swap');
+
+@layer base {
+  :root {
+    --background: 30 15% 97%;
+    --foreground: 20 20% 12%;
+    --card: 30 20% 95%;
+    --card-foreground: 20 20% 12%;
+    --popover: 30 15% 97%;
+    --popover-foreground: 20 20% 12%;
+    --primary: 15 85% 48%;
+    --primary-foreground: 0 0% 100%;
+    --secondary: 40 60% 50%;
+    --secondary-foreground: 0 0% 100%;
+    --muted: 30 15% 90%;
+    --muted-foreground: 20 10% 45%;
+    --accent: 15 70% 42%;
+    --accent-foreground: 0 0% 100%;
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 210 40% 98%;
+    --border: 30 15% 85%;
+    --input: 30 15% 85%;
+    --ring: 15 85% 48%;
+    --radius: 0.75rem;
+
+    --hero-overlay: linear-gradient(to bottom, hsla(20, 20%, 8%, 0.7), hsla(20, 20%, 8%, 0.85));
+    --section-warm: 35 30% 95%;
+    --gold: 40 80% 55%;
+
+    --sidebar-background: 0 0% 98%;
+    --sidebar-foreground: 240 5.3% 26.1%;
+    --sidebar-primary: 240 5.9% 10%;
+    --sidebar-primary-foreground: 0 0% 98%;
+    --sidebar-accent: 240 4.8% 95.9%;
+    --sidebar-accent-foreground: 240 5.9% 10%;
+    --sidebar-border: 220 13% 91%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+  body {
+    @apply bg-background text-foreground font-body antialiased;
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .scrollbar-hide {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+  .scrollbar-hide::-webkit-scrollbar {
+    display: none;
+  }
+  .fill-gold {
+    fill: hsl(var(--gold));
+  }
+  .text-gold {
+    color: hsl(var(--gold));
+  }
+}

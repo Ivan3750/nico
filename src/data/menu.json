@@ -1,0 +1,101 @@
+{
+  "categories": [
+    {
+      "id": "popular",
+      "name": "Populære",
+      "emoji": "🔥",
+      "items": [
+        { "name": "Nico's Special Pizza", "desc": "Pepperoni, løg, peberfrugt, ost, speciel sauce", "price": "89 kr", "popular": true },
+        { "name": "Blandet Kebab Durum", "desc": "Blandet kød, salat, tomat, agurk, dressing", "price": "75 kr", "popular": true },
+        { "name": "Nico's Burger", "desc": "200g bøf, cheddar, bacon, salat, specialsauce", "price": "85 kr", "popular": true },
+        { "name": "Blandet Grill Tallerken", "desc": "Kylling, lam, ris, salat, brød, dressing", "price": "99 kr", "popular": true }
+      ]
+    },
+    {
+      "id": "pizza",
+      "name": "Pizza",
+      "emoji": "🍕",
+      "items": [
+        { "name": "Margherita", "desc": "Tomatsauce, mozzarella, oregano", "price": "69 kr" },
+        { "name": "Pepperoni", "desc": "Tomatsauce, mozzarella, pepperoni", "price": "79 kr" },
+        { "name": "Nico's Special", "desc": "Pepperoni, løg, peberfrugt, ost, speciel sauce", "price": "89 kr", "popular": true },
+        { "name": "Hawaiiana", "desc": "Tomatsauce, mozzarella, skinke, ananas", "price": "79 kr" },
+        { "name": "Kebab Pizza", "desc": "Kebabkød, løg, tomat, dressing", "price": "85 kr" },
+        { "name": "Vegetar Pizza", "desc": "Tomatsauce, mozzarella, grøntsager", "price": "75 kr" }
+      ]
+    },
+    {
+      "id": "stuffed",
+      "name": "Fyldt Pizza",
+      "emoji": "🧀",
+      "items": [
+        { "name": "Fyldt Calzone", "desc": "Tomatsauce, ost, skinke, champignon", "price": "89 kr" },
+        { "name": "Fyldt Kebab Calzone", "desc": "Kebabkød, ost, løg, dressing", "price": "95 kr" },
+        { "name": "Fyldt Special", "desc": "Blandet fyld, tre slags ost", "price": "99 kr" }
+      ]
+    },
+    {
+      "id": "kids",
+      "name": "Børnepizza",
+      "emoji": "👶",
+      "items": [
+        { "name": "Børne Margherita", "desc": "Lille pizza med tomatsauce og ost", "price": "45 kr" },
+        { "name": "Børne Pepperoni", "desc": "Lille pizza med pepperoni", "price": "49 kr" }
+      ]
+    },
+    {
+      "id": "durum",
+      "name": "Durum / Kebab",
+      "emoji": "🌯",
+      "items": [
+        { "name": "Kylling Durum", "desc": "Kyllingekød, salat, tomat, agurk, dressing", "price": "65 kr" },
+        { "name": "Blandet Kebab Durum", "desc": "Blandet kød, salat, tomat, agurk, dressing", "price": "75 kr", "popular": true },
+        { "name": "Falafel Durum", "desc": "Falafel, hummus, salat, dressing", "price": "60 kr" },
+        { "name": "Kebab Tallerken", "desc": "Kebabkød, ris, salat, brød, dressing", "price": "85 kr" }
+      ]
+    },
+    {
+      "id": "burger",
+      "name": "Burgere",
+      "emoji": "🍔",
+      "items": [
+        { "name": "Classic Burger", "desc": "150g bøf, salat, tomat, løg, dressing", "price": "69 kr" },
+        { "name": "Cheese Burger", "desc": "150g bøf, cheddar, salat, dressing", "price": "75 kr" },
+        { "name": "Nico's Burger", "desc": "200g bøf, cheddar, bacon, salat, specialsauce", "price": "85 kr", "popular": true },
+        { "name": "Kylling Burger", "desc": "Kyllingefilet, salat, dressing", "price": "72 kr" }
+      ]
+    },
+    {
+      "id": "grill",
+      "name": "Grill",
+      "emoji": "🍗",
+      "items": [
+        { "name": "Kyllingespyd", "desc": "Marineret kylling, ris, salat", "price": "79 kr" },
+        { "name": "Blandet Grill", "desc": "Kylling, lam, ris, salat, brød, dressing", "price": "99 kr", "popular": true },
+        { "name": "Lammespyd", "desc": "Marinerede lammespyd med tilbehør", "price": "89 kr" }
+      ]
+    },
+    {
+      "id": "sides",
+      "name": "Tilbehør",
+      "emoji": "🍟",
+      "items": [
+        { "name": "Pommes Frites", "desc": "Sprøde pommes frites", "price": "30 kr" },
+        { "name": "Pommes m. Dressing", "desc": "Pommes med valgfri dressing", "price": "40 kr" },
+        { "name": "Coleslaw", "desc": "Hjemmelavet coleslaw", "price": "20 kr" },
+        { "name": "Løgringe", "desc": "Sprøde løgringe med dip", "price": "35 kr" }
+      ]
+    },
+    {
+      "id": "drinks",
+      "name": "Drikkevarer",
+      "emoji": "🥤",
+      "items": [
+        { "name": "Coca-Cola", "desc": "33 cl", "price": "20 kr" },
+        { "name": "Fanta", "desc": "33 cl", "price": "20 kr" },
+        { "name": "Sprite", "desc": "33 cl", "price": "20 kr" },
+        { "name": "Vand", "desc": "50 cl", "price": "15 kr" }
+      ]
+    }
+  ]
+}
